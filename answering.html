@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OpenPeer - Answering</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Londrina+Sketch&family=Mogra&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="page-header">
+        <a class="btn btn-ghost" href="index.html">Voltar</a>
+        <h1 class="title">Responder oferta</h1>
+      </header>
+
+      <section class="card section">
+        <h2 class="subtitle">1) Cole o SDP de oferta recebido</h2>
+        <p class="hint">Use o texto completo enviado por quem iniciou o chat.</p>
+        <textarea id="offer-sdp" placeholder="Cole aqui o SDP de oferta"></textarea>
+      </section>
+
+      <section class="card section">
+        <h2 class="subtitle">2) Gere e envie o SDP de resposta</h2>
+        <p class="hint">Depois de criar, copie e envie para fechar a conexao.</p>
+        <div class="actions">
+          <button id="create-answer" class="btn btn-primary" type="button">Criar resposta</button>
+          <button id="copy-answer" class="btn btn-secondary" type="button">Copiar resposta</button>
+        </div>
+        <textarea id="answer-sdp" placeholder="Seu SDP de resposta aparece aqui"></textarea>
+      </section>
+
+      <section class="card section">
+        <h2 class="subtitle">3) Chat</h2>
+        <p id="status" class="status">Aguardando oferta.</p>
+        <ul id="messages" class="messages"></ul>
+        <form id="chat-form" class="chat-form">
+          <input
+            id="chat-input"
+            type="text"
+            placeholder="Escreva sua mensagem"
+            disabled
+            autocomplete="off"
+          />
+          <button class="btn btn-primary" type="submit" disabled>Enviar</button>
+        </form>
+      </section>
+    </main>
+
+    <script src="common.js"></script>
+    <script src="answering.js"></script>
+  </body>
+</html>

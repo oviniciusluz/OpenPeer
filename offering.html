@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OpenPeer - Offering</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Londrina+Sketch&family=Mogra&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="page-header">
+        <a class="btn btn-ghost" href="index.html">Voltar</a>
+        <h1 class="title">Criar oferta</h1>
+      </header>
+
+      <section class="card section">
+        <h2 class="subtitle">1) Gere seu SDP de oferta</h2>
+        <p class="hint">Clique no botao e copie o texto completo.</p>
+        <div class="actions">
+          <button id="create-offer" class="btn btn-primary" type="button">Criar oferta</button>
+          <button id="copy-offer" class="btn btn-secondary" type="button">Copiar oferta</button>
+        </div>
+        <textarea id="offer-sdp" placeholder="Seu SDP de oferta aparece aqui"></textarea>
+      </section>
+
+      <section class="card section">
+        <h2 class="subtitle">2) Cole aqui o SDP de resposta</h2>
+        <p class="hint">Depois de receber a resposta, aplique para conectar.</p>
+        <textarea id="answer-sdp" placeholder="Cole aqui o SDP de resposta"></textarea>
+        <div class="actions">
+          <button id="apply-answer" class="btn btn-primary" type="button">Aplicar resposta</button>
+        </div>
+      </section>
+
+      <section class="card section">
+        <h2 class="subtitle">3) Chat</h2>
+        <p id="status" class="status">Pronto para criar a oferta.</p>
+        <ul id="messages" class="messages"></ul>
+        <form id="chat-form" class="chat-form">
+          <input
+            id="chat-input"
+            type="text"
+            placeholder="Escreva sua mensagem"
+            disabled
+            autocomplete="off"
+          />
+          <button class="btn btn-primary" type="submit" disabled>Enviar</button>
+        </form>
+      </section>
+    </main>
+
+    <script src="common.js"></script>
+    <script src="offering.js"></script>
+  </body>
+</html>
